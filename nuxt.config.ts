@@ -9,7 +9,7 @@ export default defineNuxtConfig({
 
   devtools: { enabled: true },
 
-  css: ['./app/assets/main.css'],
+  css: ['~/assets/main.css'],
 
   content: {
     build: {
